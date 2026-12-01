@@ -95,17 +95,6 @@ coffee      ● probably
 
 <br>
 
-## GitHub activity
-
-<div align="center">
-
-<img src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=JesusGautamah&count_private=true&show_icons=true&theme=tokyonight&hide_title=true" height="190" alt="Jesus Gautamah's GitHub statistics">
-<img src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=JesusGautamah&theme=tokyonight" height="190" alt="Most used programming languages">
-
-</div>
-
-<br>
-
 ## Find me elsewhere
 
 - Work profile: [github.com/IgorLimaJesus](https://github.com/IgorLimaJesus)
